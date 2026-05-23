@@ -1,0 +1,28 @@
+{
+  "name": "finesse-ai-finance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Driven Personal Finance Analytics Platform",
+  "author": "Ayush Jaiswal (23/CS/102, DTU)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.106.1",
+    "lucide-react": "0.408.0",
+    "next": "14.2.5",
+    "papaparse": "5.4.1",
+    "pdfjs-dist": "^5.7.284",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.12.7"
+  },
+  "devDependencies": {
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.5"
+  }
+}
